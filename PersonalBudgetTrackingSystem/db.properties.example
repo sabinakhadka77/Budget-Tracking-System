@@ -1,0 +1,8 @@
+# Copy this file to "db.properties" (same folder as pom.xml) and fill in your values.
+# db.properties is listed in .gitignore so your password is never committed.
+# Environment variables BUDGET_DB_URL, BUDGET_DB_USER, BUDGET_DB_PASSWORD override this file.
+
+db.url=jdbc:mysql://localhost:3306/personal_budget?useSSL=false&allowPublicKeyRetrieval=true
+db.user=root
+db.password=change_me
+db.poolSize=5
